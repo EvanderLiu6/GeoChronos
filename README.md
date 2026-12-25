@@ -2,13 +2,17 @@
 
 **One photo. Where and when?**
 
-[简体中文](README.zh-CN.md) · [Original V5.1 prompt (Chinese)](PROMPT-V5.1.zh-CN.txt) · [Benchmark protocol](BENCHMARK.md)
+[简体中文](README.zh-CN.md) · [Latest V5.2 prompt (Chinese)](PROMPT-V5.2.zh-CN.txt) · [V5.1 archive](PROMPT-V5.1.zh-CN.txt) · [Benchmark protocol](BENCHMARK.md)
 
 GeoChronos is an experimental prompt and evaluation framework for multimodal AI: infer where and when a photograph was taken from its visible pixels, assisted by independently obtained public geographical, historical, meteorological and astronomical evidence.
 
 It is **not** a trained model or an automated global geolocation engine. Metre-level location and second-level timing are research goals, not established performance.
 
-## First experiment: Takaoka, Japan
+## What is new in V5.2?
+
+V5.2 is the current prompt. It prioritizes identifying the exact camera position, then the date, then the time; investigators choose the most effective methods rather than follow mandatory steps. It retains fair-testing and evidence-integrity rules, and permits unknown auxiliary parameters. V5.1 remains available for comparison. V5.2 has not yet been independently benchmarked.
+
+## First experiment: Takaoka, Japan (V5.1)
 
 ![Sanitized photograph of Otogi-no-Mori Park](cases/takaoka-001/photo.jpg)
 
@@ -26,7 +30,7 @@ Single retrospective report, **n=1**; the coordinate reference was estimated fro
 ## Try it
 
 1. Choose a photograph of a public place that you have permission to use. Remove metadata and identifying details before sharing.
-2. Start an isolated session with history and memory disabled. Supply only the sanitized image and the original V5.1 prompt.
+2. Start an isolated session with history and memory disabled. Supply only the sanitized image and the latest V5.2 prompt (or V5.1 for a comparison run).
 3. Save the single predictive answer before revealing any ground truth. Record model/version, available tools, run conditions and uncertainties.
 4. Reveal the reference to a separate evaluator and score the locked answer:
 
