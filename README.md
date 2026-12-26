@@ -48,3 +48,6 @@ Only use consented or appropriately licensed photographs of public scenes. Do no
 ## License
 
 MIT for the project's text and code. The example photograph is supplied by the contributor for documentation and is not automatically relicensed under MIT; confirm separate permission before redistribution. See [LICENSE](LICENSE).
+
+
+支持 Evander Labs 的原创项目：https://afdian.com/a/evanderlabs
